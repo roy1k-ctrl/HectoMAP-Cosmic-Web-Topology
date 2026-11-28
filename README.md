@@ -1,4 +1,4 @@
-# High-Resolution Mapping of the Cosmic Web (HectoMAP)
+# Galaxy Group Identification and Topological Analysis of HectoMAP
 
 ## Project Overview
 This project implements the **Mulguisin (MGS)** topological clustering algorithm to analyze the large-scale structure of the Universe using data from the **HectoMAP survey**.
