@@ -69,13 +69,13 @@ The reported group counts should not be interpreted as confirmed populations of 
 
 ### Galaxy Groups in Hybrid Position–Velocity Space
 
-![Galaxy Groups in Hybrid Position–Velocity Space](img/rsd_phase_space.png)
+![Galaxy Groups in Hybrid Position–Velocity Space](img/Hybrid_Position_Velocity.png)
 
 Selected galaxy groups visualized using approximate spatial coordinates and redshift-derived velocity estimates.
 
 ### Topological Statistics
 
-![Topological Statistics](img/topology_stats.png)
+![Topological Statistics](img/Topological_Statistics.png)
 
 Statistical distributions of group lengths, hierarchy, connectivity, branching properties, and angular measurements.
 
