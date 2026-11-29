@@ -67,6 +67,14 @@ The reported group counts should not be interpreted as confirmed populations of 
 
 ## Visualizations
 
+### Spatial Distribution of Selected Galaxy Groups
+
+![Galaxy Group Spatial Projection](img/Galaxy_Group_Spatial_Projection.png)
+
+Two-dimensional projection of selected galaxy groups identified by the Mulguisin algorithm. The visualization illustrates their spatial distribution and internal connectivity using approximate Cartesian coordinates derived from redshift measurements and angular positions.
+
+The displayed groups are selected based on their recorded link counts.
+
 ### Galaxy Groups in Hybrid Position–Velocity Space
 
 ![Galaxy Groups in Hybrid Position–Velocity Space](img/Hybrid_Position_Velocity.png)
@@ -92,8 +100,9 @@ HectoMAP-Cosmic-Web-Topology/
 │   ├── comparison_fof.ipynb
 │   └── data_info.ipynb
 └── img/
-    ├── rsd_phase_space.png
-    └── topology_stats.png
+    ├── Galaxy_Group_Spatial_Projection.png
+    ├── Hybrid_Position_Velocity.png
+    └── Topological_Statistics.png
 ```
 
 ## Technical Specifications
