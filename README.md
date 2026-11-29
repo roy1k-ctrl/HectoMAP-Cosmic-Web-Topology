@@ -12,7 +12,7 @@ Conducted during undergraduate astronomy research at Seoul National University, 
 - **Numerical Preprocessing:** Applied coordinate transformation, deduplication, normalization, and Gaussian jitter to prepare the data for Voronoi-based clustering.
 - **Galaxy Group Identification:** Applied the Mulguisin algorithm, obtaining 36,253 groups under the selected preprocessing and linking-length configuration.
 - **Topological Analysis:** Computed statistical distributions of group lengths, generation depth, branching properties, node degrees, and angular measurements.
-- **Spatial Visualization:** Visualized selected galaxy groups in three-dimensional spatial coordinates and hybrid position–velocity coordinates.
+- **Spatial Visualization:** Visualized selected galaxy groups in three-dimensional spatial coordinates, two-dimensional projections, and hybrid position–velocity coordinates.
 
 ## Analysis Pipeline
 
@@ -39,7 +39,7 @@ The normalized linking length is adjusted using a numerical lower bound to impro
 The identified groups are characterized using statistical distributions of:
 
 - Total group length
-- Generation length
+- Length measurements returned by the MGS implementation
 - Generation depth
 - Number of child nodes
 - Node degree
@@ -74,7 +74,7 @@ The reported group counts should not be interpreted as confirmed populations of 
 
 ![Galaxy Group Spatial Projection](img/Galaxy_Group_Spatial_Projection.png)
 
-Two-dimensional projection of selected galaxy groups identified by the Mulguisin algorithm. The visualization illustrates their spatial distribution and internal connectivity using approximate Cartesian coordinates derived from redshift measurements and angular positions.
+Two-dimensional projection of selected galaxy groups identified by the Mulguisin algorithm. The visualization illustrates their projected spatial distribution using approximate Cartesian coordinates derived from redshift measurements and angular positions.
 
 The displayed groups are selected based on their recorded link counts.
 
