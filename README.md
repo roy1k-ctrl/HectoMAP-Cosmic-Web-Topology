@@ -143,14 +143,12 @@ pip install -r requirements.txt
 
 ### 3. Obtain External Research Resources
 
-The following resources are required separately:
+The following resources are required to reproduce the analysis:
 
-- HectoMAP_DR16_spec23.fits catalog
-- The external Mulguisin Python implementation
+- HectoMAP FITS catalog
+- External Mulguisin Python implementation
 
-These research resources are not distributed with this repository.
-
-Users must obtain authorized access to the catalog and clustering implementation before executing the complete analysis.
+These resources are not distributed with this repository. Users with authorized access must configure their local catalog path and ensure that the Mulguisin implementation is accessible to Python before running the notebooks.
 
 ### 4. Launch Jupyter Notebook
 
