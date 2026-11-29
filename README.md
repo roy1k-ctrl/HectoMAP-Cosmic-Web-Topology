@@ -163,8 +163,6 @@ The notebooks serve the following purposes:
 - `comparison_fof.ipynb`: Conduct preliminary Friends-of-Friends clustering.
 - `analysis_mgs.ipynb`: Perform MGS clustering, visualization, and topological analysis.
 
-Adjust the catalog path and ensure that the Mulguisin implementation is accessible to Python before running the notebooks.
-
 ## Scope and Limitations
 
 This project represents exploratory computational astronomy research.
