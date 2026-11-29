@@ -57,8 +57,11 @@ Selected galaxy groups are visualized using approximate spatial coordinates and 
 |---|---:|---:|
 | Raw Catalog Entries | 1,148,697 | 1,148,697 |
 | Entries After Initial Filtering | 112,701 | 98,175 |
+| Entries After Deduplication | Not applied | 98,174 |
 | Total Groups Reported | 111,224 | 36,253 |
-| Groups Containing at Least 10 Members | 3 | Not reported |
+| Single-Member Groups | Not reported | 21,601 |
+| Groups Containing at Least 10 Members | 3 | 1,696 |
+| Largest Group Membership | 1,160 | 210 |
 | Coordinate Representation | Redshift-derived velocity coordinates | Normalized spatial coordinates |
 
 The two analyses use different filtering procedures, coordinate representations, and linking parameters. Therefore, these results represent exploratory clustering outputs rather than a controlled quantitative comparison of algorithm performance.
